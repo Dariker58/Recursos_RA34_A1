@@ -53,7 +53,7 @@ if(venta >= 500)
   {
     resultat = 4;
   }
-  else if(factor=0)
+  else if(factor==0)
   {
     resultat = 0;
   }
