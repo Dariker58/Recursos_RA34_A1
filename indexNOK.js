@@ -45,7 +45,7 @@ function CalculaTipo(venta, retorno)
 
 if(venta >= 500)
 {
-  if(factor =100)
+  if(factor == 100)
   {
     resultat = 5;
   }
