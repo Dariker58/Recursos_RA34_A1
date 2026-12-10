@@ -75,4 +75,6 @@ else
 }
   return result;
 }
+
+module.exports = { calcula };
   
