@@ -41,4 +41,4 @@ Los primeros 6 test comprueban que todos los posibles resultados son alcanzables
 mientras que el último comprueba que pasaría en caso de que el resultado no sea un número (al dividir entre 0)
 
 Esta combinacion de tests cubre todas las posibilidades resultantes de calcular el tipo
-*/ 
+*/
